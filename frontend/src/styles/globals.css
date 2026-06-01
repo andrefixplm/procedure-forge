@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #09090b;
+    color: #e4e4e7;
+  }
+
+  body {
+    @apply bg-zinc-950 text-zinc-100 antialiased font-sans;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  * {
+    @apply border-zinc-800;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-1.5 h-1.5;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-zinc-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-700 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-zinc-600;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-zinc-900 border border-zinc-800 rounded-xl;
+  }
+
+  .input {
+    @apply bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-100
+           placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-brand-500
+           focus:border-transparent transition-colors;
+  }
+
+  .btn {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium
+           transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand-600 hover:bg-brand-500 text-white;
+  }
+
+  .btn-secondary {
+    @apply btn bg-zinc-800 hover:bg-zinc-700 text-zinc-100 border border-zinc-700;
+  }
+
+  .btn-danger {
+    @apply btn bg-red-900/30 hover:bg-red-900/60 text-red-400 border border-red-800;
+  }
+
+  .btn-ghost {
+    @apply btn hover:bg-zinc-800 text-zinc-400 hover:text-zinc-100;
+  }
+}
+
+/* MD Editor dark overrides */
+.w-md-editor {
+  background-color: #18181b !important;
+  border: 1px solid #27272a !important;
+  border-radius: 0.5rem !important;
+  color: #e4e4e7 !important;
+}
+
+.w-md-editor-toolbar {
+  background-color: #18181b !important;
+  border-bottom: 1px solid #27272a !important;
+}
+
+.w-md-editor-content {
+  background-color: #18181b !important;
+}
+
+.w-md-editor textarea {
+  color: #e4e4e7 !important;
+  background-color: #18181b !important;
+  caret-color: #60a5fa;
+}
+
+.wmde-markdown {
+  background-color: #18181b !important;
+  color: #e4e4e7 !important;
+}
+
+.wmde-markdown code {
+  background-color: #09090b !important;
+  color: #93c5fd !important;
+}
+
+.wmde-markdown pre {
+  background-color: #09090b !important;
+}
